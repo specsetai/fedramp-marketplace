@@ -525,8 +525,8 @@
       "title": "CEO and Co-Founder",
       "email": "gordon@specset.com"
     },
-    "version": "2026.12.01",
-    "lastUpdated": "2026-12-01T01:30:00Z",
+    "version": "2026.12.02",
+    "lastUpdated": "2026-12-02T01:40:00Z",
     "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.01 follows version 2026.11.25. Since 2026.11.25: Specset's first Ongoing Certification Report, covering 2026-09-01 to 2026-11-30, was issued on 2026-12-01 as a restricted trust-center resource, and the next report date is 2027-03-05 (CCM-OCR-NRD); the documentation list names the Ongoing Certification Reports and the editions of the Security Decision Record and the information-resources inventory kept with each report (CDS-CSO-HAD); the example report's entry and the trust center's access instructions no longer describe the first report as planned. The Class A Security Decision Record is at version 2026.09.14.23. Earlier versions are in this repository's history."
   },
   "documentation": [

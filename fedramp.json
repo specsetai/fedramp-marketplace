@@ -405,13 +405,13 @@
       {
         "name": "GitHub",
         "provider": "GitHub, Inc.",
-        "useCase": "Source control and CI/CD for the application and infrastructure-as-code. Dependabot security alerts and CodeQL code scanning run on the application and infrastructure repositories, with Dependabot version updates on the infrastructure repository. Deploys to production through OpenID Connect workload identity federation. GitHub also hosts the marketing website repository, whose continuous integration publishes the website and the public copy of this document; Dependabot runs on it, and the website publisher can write only the website bucket. No customer data. Specset's organization is on the GitHub Team plan; GitHub's FedRAMP listing (FR1812058188) covers GitHub Enterprise Cloud, which Specset does not use.",
+        "useCase": "Source control and CI/CD for the application and infrastructure-as-code. Dependabot security alerts and CodeQL code scanning run on the application and infrastructure repositories, with Dependabot version updates on the infrastructure repository. Deploys to production through OpenID Connect workload identity federation. GitHub also hosts the marketing website repository, whose continuous integration publishes the website and the public copy of this document; Dependabot runs on it, and the website publisher can write only the website bucket. No customer data. Specset's organization is on the GitHub Team plan; GitHub's FedRAMP listing (FR1812058188) covers GitHub Enterprise Cloud, which Specset does not use. Deployment uses no static keys: the infrastructure-plan identity is read-only, and the application's deployment identity has separately scoped write permissions. Changes reach the application, the infrastructure and www.specset.com only through pull requests that a founder approves under each repository's branch protection. Infrastructure changes are applied outside GitHub, through a logged change process that notifies both founders as each change is applied and records it in a committed log.",
         "website": "https://github.com"
       },
       {
         "name": "Slack",
         "provider": "Slack Technologies, LLC (Salesforce)",
-        "useCase": "Operational alerting and change-notification channel for the provider (infrastructure change notifications, security alerts), and delivery of prospect inquiries from the public website's contact form. Resource metadata and prospect contact details only; no customer content or customer-user data. Specset's workspace is on the Slack Pro plan; Slack offers the coverage of its FedRAMP listing (FR1823447014) on its Enterprise plans, which Specset does not use.",
+        "useCase": "Operational alerting and change-notification channel for the provider (infrastructure change notifications, security alerts), and delivery of prospect inquiries from the public website's contact form. Resource metadata and prospect contact details only; no customer content or customer-user data. Specset's workspace is on the Slack Pro plan; Slack offers the coverage of its FedRAMP listing (FR1823447014) on its Enterprise plans, which Specset does not use. Every change notification it carries is also recorded in a committed log, and alerts also reach both founders by email and, for critical alerts, by SMS.",
         "website": "https://slack.com"
       },
       {
@@ -530,7 +530,7 @@
       "email": "gordon@specset.com"
     },
     "version": "2026.12.03",
-    "lastUpdated": "2026-12-03T05:00:00Z",
+    "lastUpdated": "2026-12-03T17:53:00Z",
     "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.03 follows version 2026.12.02. Since 2026.12.02: the Perplexity entry gives the class at which FedRAMP's Marketplace has listed it since 2026-10-28, Class C; GitHub and Slack are listed with the resources that are not FedRAMP certified, because Specset's plans (GitHub Team and Slack Pro) are not the offerings their FedRAMP listings cover; and Firecrawl's provider is given by its legal name, SideGuide Technologies Inc. d/b/a Firecrawl. The Class A Security Decision Record is at version 2026.09.14.26. Earlier versions are in this repository's history."
   },
   "documentation": [

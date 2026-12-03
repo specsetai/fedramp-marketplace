@@ -405,7 +405,7 @@
       {
         "name": "GitHub",
         "provider": "GitHub, Inc.",
-        "useCase": "Source control and CI/CD for the application and infrastructure-as-code. Dependabot security alerts and CodeQL code scanning run on the application and infrastructure repositories, with Dependabot version updates on the infrastructure repository. Deploys to production through OpenID Connect workload identity federation. GitHub also hosts the marketing website repository, whose continuous integration publishes the website and the public copy of this document; Dependabot runs on it, and the website publisher can write only the website bucket. No customer data. Specset's organization is on the GitHub Team plan; GitHub's FedRAMP listing (FR1812058188) covers GitHub Enterprise Cloud, which Specset does not use. Deployment uses no static keys: the infrastructure-plan identity is read-only, and the identities that deploy the application and www.specset.com have separately scoped write permissions and trust only each repository's main branch, which changes only through pull requests that a founder approves under branch protection. Terraform changes to production are applied by a founder outside GitHub, and each apply is recorded in a log committed to the infrastructure repository.",
+        "useCase": "Source control and CI/CD for the application and infrastructure-as-code. Dependabot security alerts and CodeQL code scanning run on the application and infrastructure repositories, with Dependabot version updates on the infrastructure repository. Deploys to production through OpenID Connect workload identity federation. GitHub also hosts the marketing website repository, whose continuous integration publishes the website and the public copy of this document; Dependabot runs on it, and the website publisher can write only the website bucket. No customer data. Specset's organization is on the GitHub Team plan; GitHub's FedRAMP listing (FR1812058188) covers GitHub Enterprise Cloud, which Specset does not use. Deployment uses no static keys: the infrastructure-plan identity is read-only, and the identities that deploy the application and www.specset.com have separately scoped write permissions and trust only each repository's main branch. Terraform changes to production are applied by a founder outside GitHub, and each apply is recorded in a log committed to the infrastructure repository.",
         "website": "https://github.com"
       },
       {
@@ -530,7 +530,7 @@
       "email": "gordon@specset.com"
     },
     "version": "2026.12.03",
-    "lastUpdated": "2026-12-03T17:53:00Z",
+    "lastUpdated": "2026-12-03T20:09:00Z",
     "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.03 follows version 2026.12.02. Since 2026.12.02: the Perplexity entry gives the class at which FedRAMP's Marketplace has listed it since 2026-10-28, Class C; GitHub and Slack are listed with the resources that are not FedRAMP certified, because Specset's plans (GitHub Team and Slack Pro) are not the offerings their FedRAMP listings cover; and Firecrawl's provider is given by its legal name, SideGuide Technologies Inc. d/b/a Firecrawl. The Class A Security Decision Record is at version 2026.09.14.26. Earlier versions are in this repository's history."
   },
   "documentation": [

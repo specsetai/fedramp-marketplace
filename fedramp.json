@@ -530,7 +530,7 @@
       "email": "gordon@specset.com"
     },
     "version": "2026.12.04.2",
-    "lastUpdated": "2026-12-04T01:01:00Z",
+    "lastUpdated": "2026-12-04T17:01:00Z",
     "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.04.2 follows version 2026.12.04. Since 2026.12.04: each route limit that Specset decided on record and that a setting avoids is stated as 'By design: …', with what avoids it and who decided it when: Amazon Bedrock's global inference profiles, Azure OpenAI's Global Standard deployments, Vertex AI's location global, and Google's 30-day logging of its Frontier Models, which this version adds; the Azure OpenAI, Perplexity and Cloudflare Workers AI entries say which organizations reach each limit, and the Azure entry gives Specset's 2026-11-06 inquiry to Microsoft; the Google Cloud entry gives the clone tool's refusal of organizations with US data residency and the monitored laptops' disk-encryption check; the Google Antigravity entry and the engineering-assistant flow say that Antigravity has been refused production tools since 2026-11-18; and the engineering-assistant and administration flows say that the inspection tunnel reads no rows of organizations with US data residency. The Class A Security Decision Record is at version 2026.09.14.27. Earlier versions are in this repository's history."
   },
   "documentation": [

@@ -530,8 +530,8 @@
       "email": "gordon@specset.com"
     },
     "version": "2026.12.04.2",
-    "lastUpdated": "2026-12-04T17:01:00Z",
-    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.04.2 follows version 2026.12.04. Since 2026.12.04: each route limit that Specset decided on record and that a setting or an opt-in avoids is stated as 'By design: …', with what avoids it and who decided it when: Amazon Bedrock's global inference profiles, Azure OpenAI's Global Standard deployments, Vertex AI's location global, Cloudflare Workers AI's worldwide inference and Perplexity's retention of personal information in search queries; the Google Cloud entry adds Google's 30-day logging of its Frontier Models, which only CUI mode avoids; the Azure OpenAI, Perplexity and Cloudflare Workers AI entries say which organizations reach each limit, and the Azure entry gives Specset's 2026-11-06 inquiry to Microsoft; the Google Cloud entry gives the clone tool's refusal of organizations with US data residency and of an object store that is not local, that a developer's clone copies the project's database records but not its original files or its search vectors, and the monitored laptops' disk-encryption check; the Google Antigravity entry and the engineering-assistant flow say that Antigravity has been refused production tools since 2026-11-18; the engineering-assistant and administration flows say that the inspection tunnel reads no rows of organizations with US data residency; and the engineering-assistant flow says that the read-only service account sees the log entries of organizations in CUI mode or with US data residency only as sanitized copies, with a gap and its plan for log entries written without an organization, the 500-character excerpt of a provider's error body, from its start and end, that a failed model call's log entry keeps, the local runner's flow to an operator's Claude Code or Codex sign-in, and that the security events of those organizations also go to the locked audit bucket; the Google Cloud entry adds that turning off Anthropic's models for an organization not in CUI mode moves its Claude Opus calls to Gemini 4 Neon; and the Perplexity entry adds the text a user types into a product-documentation lookup. The Class A Security Decision Record is at version 2026.09.14.27. Earlier versions are in this repository's history."
+    "lastUpdated": "2026-12-04T23:21:27Z",
+    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.04.2 follows version 2026.12.04. Since 2026.12.04: each route limit that Specset decided on record and that a setting or an opt-in avoids is stated as 'By design: …', with what avoids it and who decided it when: Amazon Bedrock's global inference profiles, Azure OpenAI's Global Standard deployments, Vertex AI's location global, Cloudflare Workers AI's worldwide inference and Perplexity's retention of personal information in search queries; the Google Cloud entry adds Google's 30-day logging of its Frontier Models, which only CUI mode avoids; the Azure OpenAI, Perplexity and Cloudflare Workers AI entries say which organizations reach each limit, and the Azure entry gives Specset's 2026-11-06 inquiry to Microsoft; the Google Cloud entry gives the clone tool's refusal of organizations with US data residency and of an object store that is not local, that a developer's clone copies the project's database records but not its original files or its search vectors, and the monitored laptops' disk-encryption check; the Google Antigravity entry and the engineering-assistant flow say that Antigravity has been refused production tools since 2026-11-18; the engineering-assistant and administration flows say that the inspection tunnel reads no rows of organizations with US data residency; and the engineering-assistant flow says that the read-only service account sees the log entries of organizations in CUI mode or with US data residency only as sanitized copies, with a gap and its plan for log entries written without an organization, the 500-character excerpt of a provider's error body, from its start and end, that a failed model call's log entry keeps, the local runner's flow to an operator's Claude Code or Codex sign-in, and that the security events of those organizations also go to the locked audit bucket; the Google Cloud entry adds that turning off Anthropic's models for an organization not in CUI mode moves its Claude Opus calls to Gemini 4 Neon; and the Perplexity entry adds the text a user types into a product-documentation lookup. The Class A Security Decision Record is at version 2026.09.14.28. Earlier versions are in this repository's history."
   },
   "documentation": [
     {
@@ -673,9 +673,9 @@
       "type": "Procedure",
       "file": "incident-response.pdf",
       "summary": "Incident detection, triage, FedRAMP reportability evaluation, initial, ongoing and final incident reports, the FedRAMP Security Inbox procedure and the quarterly review.",
-      "wordCount": 4029,
-      "currentVersion": "2026-11-19",
-      "lastUpdated": "2026-11-19",
+      "wordCount": 4248,
+      "currentVersion": "2026-12-01",
+      "lastUpdated": "2026-12-01",
       "relatedFedRampPractices": [
         "IEC-CSO-EFR",
         "IEC-CSO-EFI",
@@ -704,9 +704,9 @@
       "type": "Procedure",
       "file": "vulnerability-management.pdf",
       "summary": "Persistent vulnerability detection, PAIN-based evaluation, response timeframes, exceptions and risk acceptance, and the monthly vulnerability activity report.",
-      "wordCount": 5792,
-      "currentVersion": "2026-11-25",
-      "lastUpdated": "2026-11-25",
+      "wordCount": 5850,
+      "currentVersion": "2026-12-04",
+      "lastUpdated": "2026-12-03",
       "relatedFedRampPractices": [
         "VDR (all rules)",
         "VER (all rules)"
@@ -719,8 +719,8 @@
       "file": "12-recovery-and-backup-configuration.pdf",
       "summary": "Service recovery objectives, backup configuration by datastore, recovery procedures and the recovery testing cadence.",
       "wordCount": 1340,
-      "currentVersion": "2026-10-20",
-      "lastUpdated": "2026-10-20",
+      "currentVersion": "2026-12-04",
+      "lastUpdated": "2026-12-04",
       "relatedFedRampPractices": [
         "KSI-RPL-ARP",
         "KSI-RPL-RRO",
@@ -734,9 +734,9 @@
       "type": "Procedure",
       "file": "https://docs.specset.com/docs/secure-configuration",
       "summary": "For the administrators of a customer organization: the accounts that control an organization, the recommended security settings for one holding federal information or CUI, and how account access is requested and recovered.",
-      "wordCount": 2044,
+      "wordCount": 2109,
       "currentVersion": "2026.11.20.1",
-      "lastUpdated": "2026-11-21",
+      "lastUpdated": "2026-12-01",
       "relatedFedRampPractices": [
         "SCG-CSO-RSC",
         "SCG-CSO-PUB",
@@ -811,9 +811,9 @@
       "type": "Procedure",
       "file": "privileged-access.md",
       "summary": "How the founders obtain administrative access to production per task, with a reason and for a limited time, through Privileged Access Manager, and the last-resort path.",
-      "wordCount": 4398,
-      "currentVersion": "edition 2026-11-25",
-      "lastUpdated": "2026-11-25",
+      "wordCount": 4422,
+      "currentVersion": "edition 2026-12-03",
+      "lastUpdated": "2026-12-03",
       "relatedFedRampPractices": [
         "KSI-IAM-JIT",
         "KSI-IAM-ELP"

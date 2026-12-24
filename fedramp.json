@@ -339,7 +339,7 @@
       {
         "name": "Intercom",
         "provider": "Intercom, Inc.",
-        "useCase": "In-app customer support chat for organizations neither in CUI mode nor with US data residency. Processes customer user contact details, support conversation content and the address and title of the page the messenger is open on; no project documents. The messenger never loads for an organization in CUI mode or with US data residency, and those organizations' memberships are never shared with Intercom.",
+        "useCase": "Earlier customer support conversations. Until 2026-12-24 Intercom was the in-app support chat for organizations neither in CUI mode nor with US data residency. Since then the application provides that chat itself and keeps its messages inside the boundary, and it no longer loads Intercom's messenger or shares user details with Intercom for any organization. Intercom still holds the earlier conversations, including the screenshots customers attached, with customer users' contact details and the address and title of the page the messenger was open on. It also receives the replies customers send to its emails, which Specset staff read and answer there. Specset sends it no project documents.",
         "website": "https://www.intercom.com"
       },
       {
@@ -438,15 +438,15 @@
         "from": "Customer users' browsers, the specset command-line tool and MCP clients",
         "to": "Application API server and static web application (inside the boundary)",
         "path": "HTTPS (TLS 1.2+ policy) to Google Cloud's global external Application Load Balancer; API requests pass Cloud Armor; static files come from Cloud Storage",
-        "data": "Customer content, account data and credentials",
+        "data": "Customer content, support messages, account data and credentials",
         "securityCategory": "Moderate"
       },
       {
-        "name": "Support chat",
-        "from": "Customer users' browsers, for organizations not in CUI mode",
+        "name": "Replies to support emails from Intercom",
+        "from": "Customer users' own email, when they reply to a support email that Intercom sent",
         "to": "Intercom (United States hosting)",
-        "path": "HTTPS from the in-app support messenger; the messenger never loads for an organization in CUI mode",
-        "data": "Customer users' contact details and identification hashes, and support conversation content; no project documents",
+        "path": "Email, outside the application. The application's own support chat, which replaced Intercom's messenger on 2026-12-24, is part of the customer access flow",
+        "data": "Customer users' contact details and what they write or attach in the reply",
         "securityCategory": "Moderate"
       },
       {
@@ -529,9 +529,9 @@
       "title": "CEO and Co-Founder",
       "email": "gordon@specset.com"
     },
-    "version": "2026.12.24",
+    "version": "2026.12.24.2",
     "lastUpdated": "2026-12-23T15:34:00Z",
-    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.24 follows version 2026.12.08. Since 2026.12.08: Amazon Textract, which reads the text of scanned submittal pages for organizations not in CUI mode, is listed among the AWS US East/West supporting services, in the AI processing flow for organizations not in CUI mode, among the services organizations in CUI mode don't use, and as reached at its FIPS endpoint in the data-in-transit module entry; Amazon Bedrock AgentCore Web Search, whose host the egress allow-list admits since 2026-12-22, is listed among the AWS US East/West supporting services and in the AI processing flow for organizations not in CUI mode, and the information-flow summary and the Perplexity entry say that an organization with US data residency has its web searches and product-documentation lookups off until the application release that sends them to it; the AWS organization's AI services opt-out of 2026-12-21 is stated, with Amazon Bedrock AgentCore not among the services it lists; and the egress allow-list count is 38 hostnames. Version 2026.12.08 gave 34, which no longer counted Amazon Bedrock in AWS GovCloud (US) at its FIPS endpoint (added 2026-12-07) or the Google Map Tiles host (added 2026-12-17); the Amazon Bedrock AgentCore host (added 2026-12-22) and Amazon Textract's FIPS host make 38. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
+    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.24.2 follows version 2026.12.24. Since 2026.12.24: the application provides its own support chat, which replaced Intercom's messenger on 2026-12-24 for organizations neither in CUI mode nor with US data residency. The Intercom entry now describes the earlier conversations Intercom holds and the email replies it still receives, the information flow from customers' browsers to Intercom is replaced by one for those replies, and the customer access flow names support messages. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
   },
   "documentation": [
     {

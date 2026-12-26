@@ -339,7 +339,7 @@
       {
         "name": "Intercom",
         "provider": "Intercom, Inc.",
-        "useCase": "Earlier customer support conversations. Until 2026-12-24 Intercom was the in-app support chat for organizations neither in CUI mode nor with US data residency. Since then the application provides that chat itself and keeps its messages inside the boundary, and it no longer loads Intercom's messenger or shares user details with Intercom for any organization. Intercom still holds the earlier conversations, including the screenshots customers attached, with customer users' contact details and the address and title of the page the messenger was open on. It also receives the replies customers send to its emails, which Specset staff read and answer there. Specset sends it no project documents.",
+        "useCase": "Earlier customer support conversations. Until 2026-12-24 Intercom was the in-app support chat for organizations neither in CUI mode nor with US data residency. Since then the application provides that chat itself and stores its messages inside the boundary, and it no longer loads Intercom's messenger or shares user details with Intercom for any organization. Intercom still holds the earlier conversations, including the screenshots customers attached, with customer users' contact details and the address and title of the page the messenger was open on. It also receives the replies customers send to its emails, which Specset staff read and answer there. Specset sends it no project documents.",
         "website": "https://www.intercom.com"
       },
       {

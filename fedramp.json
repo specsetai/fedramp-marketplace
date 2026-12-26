@@ -536,7 +536,7 @@
       "email": "gordon@specset.com"
     },
     "version": "2026.12.26",
-    "lastUpdated": "2026-12-23T15:34:00Z",
+    "lastUpdated": "2026-12-26T20:14:51Z",
     "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.26 follows version 2026.12.24. Since 2026.12.24: the USGS National Map imagery services, which give agents with the code sandbox public aerial photographs of a site, are listed among the third-party information resources and in the information flows, and are not used for organizations in CUI mode or with US data residency; the application's own support chat, which replaced Intercom's messenger on 2026-12-24 for organizations neither in CUI mode nor with US data residency, is described, the Intercom entry covers the earlier conversations it holds and the email replies it still receives, and the information flow from customers' browsers to Intercom is replaced by one for those replies; and the information-flow summary no longer counts the hostnames on the egress allow-list, which are still each named exactly. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
   },
   "documentation": [

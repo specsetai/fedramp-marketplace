@@ -339,7 +339,7 @@
       {
         "name": "Intercom",
         "provider": "Intercom, Inc.",
-        "useCase": "In-app customer support chat for organizations neither in CUI mode nor with US data residency. Processes customer user contact details, support conversation content and the address and title of the page the messenger is open on; no project documents. The messenger never loads for an organization in CUI mode or with US data residency, and those organizations' memberships are never shared with Intercom.",
+        "useCase": "Earlier customer support conversations. Until 2026-12-24 Intercom was the in-app support chat for organizations neither in CUI mode nor with US data residency. Since then the application provides that chat itself and stores its messages inside the boundary, and it no longer loads Intercom's messenger or shares user details with Intercom for any organization. Intercom still holds the earlier conversations, including the screenshots customers attached, with customer users' contact details and the address and title of the page the messenger was open on. It also receives the replies customers send to its emails, which Specset staff read and answer there. Specset sends it no project documents.",
         "website": "https://www.intercom.com"
       },
       {
@@ -444,15 +444,15 @@
         "from": "Customer users' browsers, the specset command-line tool and MCP clients",
         "to": "Application API server and static web application (inside the boundary)",
         "path": "HTTPS (TLS 1.2+ policy) to Google Cloud's global external Application Load Balancer; API requests pass Cloud Armor; static files come from Cloud Storage",
-        "data": "Customer content, account data and credentials",
+        "data": "Customer content, support messages, account data and credentials",
         "securityCategory": "Moderate"
       },
       {
-        "name": "Support chat",
-        "from": "Customer users' browsers, for organizations not in CUI mode",
+        "name": "Replies to support emails from Intercom",
+        "from": "Customer users' own email, when they reply to a support email that Intercom sent",
         "to": "Intercom (United States hosting)",
-        "path": "HTTPS from the in-app support messenger; the messenger never loads for an organization in CUI mode",
-        "data": "Customer users' contact details and identification hashes, and support conversation content; no project documents",
+        "path": "Email, outside the application. The application's own support chat, which replaced Intercom's messenger on 2026-12-24, is part of the customer access flow",
+        "data": "Customer users' contact details and what they write or attach in the reply",
         "securityCategory": "Moderate"
       },
       {
@@ -537,7 +537,7 @@
     },
     "version": "2026.12.26",
     "lastUpdated": "2026-12-23T15:34:00Z",
-    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.26 follows version 2026.12.24. Since 2026.12.24: the USGS National Map imagery services, which give agents with the code sandbox public aerial photographs of a site, are listed among the third-party information resources and in the information flows, and are not used for organizations in CUI mode or with US data residency; and the information-flow summary no longer counts the hostnames on the egress allow-list, which are still each named exactly. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
+    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.26 follows version 2026.12.24. Since 2026.12.24: the USGS National Map imagery services, which give agents with the code sandbox public aerial photographs of a site, are listed among the third-party information resources and in the information flows, and are not used for organizations in CUI mode or with US data residency; the application's own support chat, which replaced Intercom's messenger on 2026-12-24 for organizations neither in CUI mode nor with US data residency, is described, the Intercom entry covers the earlier conversations it holds and the email replies it still receives, and the information flow from customers' browsers to Intercom is replaced by one for those replies; and the information-flow summary no longer counts the hostnames on the egress allow-list, which are still each named exactly. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
   },
   "documentation": [
     {

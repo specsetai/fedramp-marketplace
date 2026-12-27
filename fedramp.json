@@ -543,7 +543,7 @@
     },
     "version": "2026.12.27",
     "lastUpdated": "2026-12-27T19:31:26Z",
-    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.27 follows version 2026.12.26. Since 2026.12.26: the Google Maps Platform Map Tiles API, which shows satellite imagery under a site's 3D models for projects that opt in, is listed among the third-party information resources and in the information flows, and is not used for organizations in CUI mode or with US data residency. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
+    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.27 follows version 2026.12.26. Since 2026.12.26: the Google Maps Platform Map Tiles API, which shows satellite imagery under a site's 3D models for projects that opt in, is listed among the third-party information resources and in the information flows, and is not used for organizations in CUI mode or with US data residency; and the policy and procedure reference gives the current editions of the Privileged access procedure and the Secure Configuration Guide. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
   },
   "documentation": [
     {
@@ -746,9 +746,9 @@
       "type": "Procedure",
       "file": "https://docs.specset.com/docs/secure-configuration",
       "summary": "For the administrators of a customer organization: the accounts that control an organization, the recommended security settings for one holding federal information or CUI, and how account access is requested and recovered.",
-      "wordCount": 2871,
+      "wordCount": 3133,
       "currentVersion": "2026.12.03.1",
-      "lastUpdated": "2026-12-05",
+      "lastUpdated": "2026-12-27",
       "relatedFedRampPractices": [
         "SCG-CSO-RSC",
         "SCG-CSO-PUB",
@@ -823,9 +823,9 @@
       "type": "Procedure",
       "file": "privileged-access-procedure.pdf",
       "summary": "How the founders obtain administrative access to production per task, with a reason and for a limited time, through Privileged Access Manager, and the last-resort path.",
-      "wordCount": 3599,
-      "currentVersion": "2026-12-08",
-      "lastUpdated": "2026-12-08",
+      "wordCount": 3619,
+      "currentVersion": "2026-12-18",
+      "lastUpdated": "2026-12-18",
       "relatedFedRampPractices": [
         "KSI-IAM-JIT",
         "KSI-IAM-ELP"
